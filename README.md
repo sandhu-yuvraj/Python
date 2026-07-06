@@ -19,5 +19,6 @@ Elementary Python Programs
 - `fizzbuzz.py` - The FizzBuzz problem.
 - `grade.py` - Takes marks as input and displays the grade.
 - `hello-world` - Prints "Hello, World".
+- `numeric-triangle.cpp` - Builds a right angled triangle based on user's input.
 - `tables.py` - Prints the table of a desired number to desired number of multiples.
 - `tip.py` - Calculates the amount to be given as tip based on bill and percentage of it to be tipped.
