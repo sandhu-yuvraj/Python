@@ -14,6 +14,7 @@ Elementary Python Programs
 - `calculator.py` - Takes two numbers as input from the user and performs basic arithmetic operations.
 - `custom-calc.py` - A custom calculator where user inputs 2 number and the operation to be performed on them.
 - `einstein.py` - Converts mass into it's energy equivalent using Einstein's famous equation of relativity.
+- `emoji.py` - Prints emojis.
 - `fizzbuzz-modified.py` - Custom FizzBuzz program.
 - `fizzbuzz-simple.py` - Simplified fizzbuzz problem, checks divisibility of a number by 3 and 5.
 - `fizzbuzz.py` - The FizzBuzz problem.
