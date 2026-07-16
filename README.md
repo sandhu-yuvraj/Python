@@ -23,3 +23,4 @@ Elementary Python Programs
 - `numeric-triangle.cpp` - Builds a right angled triangle based on user's input.
 - `tables.py` - Prints the table of a desired number to desired number of multiples.
 - `tip.py` - Calculates the amount to be given as tip based on bill and percentage of it to be tipped.
+- `vowelCounter.py` - Counts the number of vowels in the text entered.
