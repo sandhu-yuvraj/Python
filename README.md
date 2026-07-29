@@ -19,6 +19,7 @@ Elementary Python Programs
 - `fizzbuzz-simple.py` - Simplified fizzbuzz problem, checks divisibility of a number by 3 and 5.
 - `fizzbuzz.py` - The FizzBuzz problem.
 - `grade.py` - Takes marks as input and displays the grade.
+- `gradeList.py` - Takes various input and calculates grade, average etc.
 - `hello-world` - Prints "Hello, World".
 - `numeric-triangle.cpp` - Builds a right angled triangle based on user's input.
 - `tables.py` - Prints the table of a desired number to desired number of multiples.
