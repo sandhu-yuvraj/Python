@@ -10,6 +10,7 @@ Elementary Python Programs
 - `add-integers.py` - Takes two integers as input from user and prints their sum.
 - `age-calculator.py` - Takes year of birth as input from user and prints the age as of 2026.
 - `area-of-rectangle.py` - Takes length and width as input from user and prints the area.
+- `banking.py` - Implement simple banking system with deposit, withdraw, and balance display methods.
 - `bmi.py` - Calculates BMI and classifies it.
 - `calculator.py` - Takes two numbers as input from the user and performs basic arithmetic operations.
 - `custom-calc.py` - A custom calculator where user inputs 2 number and the operation to be performed on them.
