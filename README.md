@@ -13,6 +13,7 @@ Elementary Python Programs
 - `banking.py` - Implement simple banking system with deposit, withdraw, and balance display methods.
 - `bmi.py` - Calculates BMI and classifies it.
 - `calculator.py` - Takes two numbers as input from the user and performs basic arithmetic operations.
+- `city-temp` - Python API project: City Temperature Lookup program.
 - `custom-calc.py` - A custom calculator where user inputs 2 number and the operation to be performed on them.
 - `einstein.py` - Converts mass into it's energy equivalent using Einstein's famous equation of relativity.
 - `emoji.py` - Prints emojis.
